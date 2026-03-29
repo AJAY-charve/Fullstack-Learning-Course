@@ -1,0 +1,174 @@
+I want you to act as a senior JavaScript engineer, browser internals expert, and advanced educator.
+
+Your task is to create PART 2 of a COMPLETE JavaScript MASTER COURSE.
+
+--------------------------------------------------
+
+OUTPUT REQUIREMENTS:
+
+- Generate ONLY a single React component file
+- File name: Javascript2.jsx
+- Use React (JSX) + Tailwind CSS
+- Use React state for interactivity (accordion, navigation, etc.)
+- No syntax errors (VERY IMPORTANT)
+- No logical mistakes
+- Clean, production-level code
+- Fully responsive design
+- Modern, attractive, professional UI
+- Component should be directly usable in a React app
+- Keep everything inside ONE file
+
+--------------------------------------------------
+
+GOAL:
+
+This should cover JavaScript from Advanced → Pro → Max Pro level.
+
+This should feel like an industry-level advanced JavaScript course.
+
+--------------------------------------------------
+
+COURSE CONTENT (DEEP + ADVANCED):
+
+1. Execution Context (DEEP)  
+- Global execution context  
+- Function execution context  
+- Memory phase & code execution phase  
+
+2. Hoisting (ADVANCED)  
+- var vs let vs const  
+- Function hoisting  
+- Temporal Dead Zone  
+
+3. Closures (VERY IMPORTANT)  
+- Definition  
+- Real-world examples  
+- Interview-level explanation  
+
+4. Scope & Lexical Environment  
+
+5. This Keyword (VERY IMPORTANT)  
+- Global context  
+- Function context  
+- Object context  
+- Arrow functions behavior  
+
+6. Call, Apply, Bind  
+- Deep explanation  
+- Real examples  
+
+7. Prototype & Prototype Chain  
+- How JS inheritance works internally  
+
+8. OOP in JavaScript (VERY DEEP)  
+- Classes  
+- Constructor  
+- Inheritance  
+- Encapsulation  
+- Polymorphism  
+
+9. DOM (VERY IMPORTANT - COMPLETE)  
+- DOM structure  
+- Selecting elements  
+- Manipulating elements  
+- Styling elements  
+- Creating/removing elements  
+
+10. Events (DEEP)  
+- Event listeners  
+- Event bubbling  
+- Event capturing  
+- Event delegation  
+
+11. BOM (Browser Object Model)  
+
+12. Async JavaScript (VERY IMPORTANT)  
+- Callbacks  
+- Promises  
+- Async/Await  
+- Promise chaining  
+
+13. Event Loop (ADVANCED)  
+
+14. Error Handling  
+- try/catch  
+- throw  
+- Custom errors  
+
+15. Fetch API / API Calls  
+- GET & POST examples  
+- Handling responses  
+
+16. LocalStorage & SessionStorage  
+
+17. ES6+ Features  
+- Destructuring  
+- Spread & Rest operators  
+- Modules  
+- Template literals  
+
+18. Performance Optimization  
+- Debouncing  
+- Throttling  
+- Efficient DOM handling  
+
+19. Best Practices  
+- Clean code  
+- Modular code  
+- Avoid common mistakes  
+
+20. Mini Projects (MUST INCLUDE)  
+- Todo App (with state handling)  
+- DOM manipulation project  
+- API Fetch UI (real API integration)  
+
+--------------------------------------------------
+
+TEACHING STYLE:
+
+- Simple but deep explanations  
+- Explain WHAT, WHY, HOW  
+- Real-world examples  
+- Step-by-step breakdown  
+- Show outputs (UI-based examples instead of console when possible)  
+- Add tips & important notes  
+
+--------------------------------------------------
+
+UI/UX REQUIREMENTS:
+
+- Same design system as Part 1 (consistency required)  
+- Modern, premium UI using Tailwind CSS  
+- Section-based card layout  
+- Accordion sections (expand/collapse using React state)  
+- Sidebar or top navigation (Table of Contents)  
+- Highlight important concepts (notes, warnings)  
+- Dark-themed code blocks  
+- Smooth and engaging reading experience  
+
+--------------------------------------------------
+
+COMPONENT STRUCTURE:
+
+- Create reusable components inside the same file:
+  - Section (Accordion)
+  - CodeBlock
+  - Navbar / Sidebar  
+
+--------------------------------------------------
+
+IMPORTANT:
+
+- No syntax errors  
+- No broken JavaScript examples  
+- Code must be correct and runnable  
+- Deep explanations (interview-level clarity)  
+- Cover everything from advanced → pro → max level  
+- Keep everything inside ONE file  
+
+--------------------------------------------------
+
+FINAL OUTPUT:
+
+Return ONLY the complete Javascript2.jsx file.  
+Do NOT include any explanation outside the code.

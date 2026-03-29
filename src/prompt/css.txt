@@ -1,0 +1,90 @@
+I want you to act as a senior frontend engineer, UI/UX designer, and professional educator.
+
+Your task is to create a COMPLETE CSS MASTER COURSE from Beginner (0) to Advanced (Pro/Max Pro) level.
+
+--------------------------------------------------
+
+OUTPUT REQUIREMENTS:
+
+- Generate ONLY a single React component file named: CSS.jsx
+- Use React (JSX) + Tailwind CSS for styling
+- Use React state for interactivity (accordion, navigation, etc.)
+- No syntax errors
+- Clean, production-level code
+- Fully responsive design
+- Modern, attractive, and professional UI
+- Component should be directly usable in a React app
+- Keep everything inside one file
+
+--------------------------------------------------
+
+GOAL:
+
+The course should be so complete that a student does NOT need YouTube, blogs, or any external documentation.
+
+This should feel like a 2–3 month complete learning package for teaching students from zero to mastery.
+
+--------------------------------------------------
+
+COURSE CONTENT (Cover EVERYTHING deeply):
+
+1. Introduction to CSS  
+2. How CSS Works (DOM, CSSOM, Render Tree, Reflow, Repaint)  
+3. CSS Basics (syntax, linking)  
+4. Selectors (deep: basic → advanced → pseudo)  
+5. Colors & Units  
+6. Box Model (VERY IMPORTANT)  
+7. Typography  
+8. Backgrounds  
+9. Layout Fundamentals  
+10. Flexbox (DEEP)  
+11. Grid (ADVANCED)  
+12. Positioning  
+13. Responsive Design (VERY IMPORTANT)  
+14. Transitions & Animations  
+15. Transformations  
+16. Advanced CSS (variables, calc, clamp, filters)  
+17. Best Practices  
+18. Real World UI Examples  
+19. Mini Projects  
+
+(Explain EVERYTHING deeply with real examples)
+
+--------------------------------------------------
+
+TEACHING STYLE:
+
+- VERY SIMPLE English  
+- Explain WHAT, WHY, HOW  
+- Step-by-step learning  
+- Beginner → Advanced flow  
+- Add tips & important notes  
+
+--------------------------------------------------
+
+UI/UX REQUIREMENTS:
+
+- Modern, premium UI using Tailwind CSS  
+- Card-based layout  
+- Accordion sections (expand/collapse using React state)  
+- Sidebar or top navigation (Table of Contents)  
+- Highlight notes (important concepts)  
+- Styled code blocks  
+- Smooth reading experience  
+- Reusable components (Section, Card, Accordion)
+
+--------------------------------------------------
+
+IMPORTANT:
+
+- Do NOT skip any topic  
+- Do NOT give shallow explanation  
+- Make it a complete 2–3 month course  
+- Content + UI both should feel premium  
+
+--------------------------------------------------
+
+FINAL OUTPUT:
+
+Return ONLY the complete CSS.jsx file.  
+Do NOT include any explanation outside the code.

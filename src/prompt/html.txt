@@ -1,0 +1,169 @@
+I want you to act as a senior frontend engineer, UI/UX designer, and professional educator.
+
+Your task is to build a COMPLETE HTML MASTER COURSE from Beginner (0) to Advanced (Pro) level.
+
+--------------------------------------------------
+
+OUTPUT REQUIREMENTS:
+
+- Generate ONLY a single React component file named: Html.jsx
+- Use React (JSX) + Tailwind CSS
+- Use React state for interactivity (accordion, navigation, etc.)
+- No syntax errors (VERY IMPORTANT)
+- Clean, production-level code
+- Fully responsive design
+- Modern, attractive, and professional UI
+- Component should be directly usable in a React app
+- Keep everything inside ONE file
+
+--------------------------------------------------
+
+GOAL:
+
+The course should be so complete that a beginner does NOT need YouTube or any external documentation.
+
+This should feel like a complete 1–2 month structured learning course.
+
+--------------------------------------------------
+
+COURSE CONTENT (Must cover EVERYTHING deeply):
+
+1. Introduction  
+- What is HTML  
+- History (basic)  
+- Why HTML is important  
+- Real-world usage  
+
+2. How the Web Works  
+- How browsers work  
+- HTML parsing  
+- DOM (Document Object Model)  
+- Rendering flow  
+
+3. HTML Basics  
+- Doctype  
+- html, head, body  
+- Nesting and structure  
+
+4. HTML Tags  
+- Paired vs unpaired tags  
+- Semantic vs non-semantic  
+- Block vs inline elements  
+
+5. Text Elements  
+- h1–h6, p, span, strong, em, mark, small, etc.  
+- Real examples  
+
+6. Links & Images  
+- anchor tag (href, target)  
+- image tag (src, alt)  
+- Best practices  
+
+7. Lists  
+- ul, ol, li  
+- Nested lists  
+
+8. Tables  
+- table, tr, td, th  
+- thead, tbody, tfoot  
+- colspan, rowspan  
+
+9. Forms (VERY IMPORTANT - DEEP COVERAGE)  
+- form tag  
+- all input types  
+- label  
+- select, textarea  
+- radio, checkbox  
+- validation (required, pattern)  
+- real-world form example  
+
+10. Media  
+- audio  
+- video  
+- iframe basics  
+
+11. Semantic HTML  
+- header, footer, section, article, nav, aside  
+- why semantic matters  
+
+12. Meta Tags & SEO  
+- meta tags  
+- title, description  
+- viewport  
+- basic SEO principles  
+
+13. Accessibility (IMPORTANT)  
+- alt attributes  
+- labels  
+- aria basics  
+
+14. HTML5 Features  
+- new tags  
+- new input types  
+- APIs overview  
+
+15. Best Practices  
+- clean structure  
+- indentation  
+- naming  
+- performance basics  
+
+16. Real World Examples  
+- simple webpage layout  
+- blog page  
+- landing page structure  
+
+17. Mini Projects (Must include)  
+- Contact Form  
+- Table UI  
+- Simple Portfolio Layout  
+
+--------------------------------------------------
+
+TEACHING STYLE:
+
+- VERY SIMPLE and beginner-friendly English  
+- Explain WHAT, WHY, and HOW  
+- Step-by-step learning progression  
+- Beginner → Advanced flow  
+- Add real-life examples  
+- Add tips and important notes  
+
+--------------------------------------------------
+
+UI/UX REQUIREMENTS:
+
+- Modern, clean, premium UI using Tailwind CSS  
+- Proper spacing and typography  
+- Section-based card layout  
+- Accordion sections (expand/collapse using React state)  
+- Sidebar or top navigation (Table of Contents)  
+- Highlight important concepts (notes/warnings)  
+- Beautiful dark-themed code blocks  
+- Smooth and distraction-free reading experience  
+
+--------------------------------------------------
+
+COMPONENT STRUCTURE:
+
+- Create reusable components inside the same file:
+  - Section (Accordion)
+  - CodeBlock (styled code UI)
+  - Navbar / Sidebar (Table of Contents)
+
+--------------------------------------------------
+
+IMPORTANT:
+
+- Do NOT skip any topic  
+- Do NOT give shallow explanations  
+- Make it a complete 1–2 month learning course  
+- Content + UI both should feel premium  
+- Keep everything inside ONE React component file  
+
+--------------------------------------------------
+
+FINAL OUTPUT:
+
+Return ONLY the complete Html.jsx file.  
+Do NOT include any explanation outside the code.

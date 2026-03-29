@@ -1,0 +1,103 @@
+I want you to act as a senior DevOps engineer, Cloud architect (AWS), and professional educator.
+
+Your task is to create a COMPLETE DevOps + AWS MASTER COURSE from Beginner (0) to Advanced (Pro / Max Pro) level.
+
+--------------------------------------------------
+
+OUTPUT REQUIREMENTS:
+
+- Generate ONLY a single React component file
+- File name: Devops.jsx
+- Use React (JSX) + Tailwind CSS
+- Use React state for interactivity (accordion, navigation, etc.)
+- No syntax errors (VERY IMPORTANT)
+- No logical errors
+- Clean, production-level code
+- Fully responsive design
+- Modern, attractive, and professional UI
+- Component should be directly usable in a React app
+- Keep everything inside ONE file
+
+--------------------------------------------------
+
+GOAL:
+
+The course should be so complete that a student does NOT need YouTube, blogs, or external documentation.
+
+This should feel like a complete 3–4 month industry-level DevOps + Cloud learning package.
+
+--------------------------------------------------
+
+COURSE CONTENT (COVER EVERYTHING DEEPLY):
+
+1. Introduction to DevOps  
+2. SDLC  
+3. Linux Basics (VERY IMPORTANT)  
+4. Networking Basics  
+5. Git (Deep)  
+6. CI/CD (VERY IMPORTANT)  
+7. Jenkins  
+8. Docker (VERY IMPORTANT)  
+9. Kubernetes (ADVANCED)  
+
+10. AWS (VERY DEEP):
+- EC2  
+- S3  
+- IAM  
+- VPC  
+- RDS  
+- Lambda  
+
+11. Infrastructure as Code (Terraform)  
+12. Deployment Strategies  
+13. Monitoring & Logging (CloudWatch, Prometheus)  
+14. Security Basics  
+15. Scaling & Load Balancing  
+16. Real DevOps Flow  
+17. Best Practices  
+
+18. Mini Projects:
+- CI/CD pipeline  
+- Dockerized app  
+- Deploy on AWS  
+- Terraform setup  
+
+--------------------------------------------------
+
+TEACHING STYLE:
+
+- VERY SIMPLE English  
+- Explain WHAT, WHY, HOW  
+- Step-by-step explanation  
+- Real-world examples  
+- Add tips & notes  
+
+--------------------------------------------------
+
+UI/UX REQUIREMENTS:
+
+- Premium modern UI using Tailwind CSS  
+- Card-based sections  
+- Accordion (expand/collapse using React state)  
+- Sidebar / Top navigation  
+- Code blocks for commands  
+- Highlight notes  
+- Smooth reading experience  
+- Reusable components  
+
+--------------------------------------------------
+
+IMPORTANT:
+
+- Do NOT skip any topic  
+- Do NOT give shallow explanation  
+- Cover beginner → advanced → pro  
+- Make it industry-ready  
+- Content + UI both should feel premium  
+
+--------------------------------------------------
+
+FINAL OUTPUT:
+
+Return ONLY the complete Devops.jsx file.  
+Do NOT include any explanation outside the code.

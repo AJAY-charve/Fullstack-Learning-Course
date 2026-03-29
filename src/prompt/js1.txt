@@ -1,0 +1,143 @@
+I want you to act as a senior JavaScript engineer, browser expert, and professional educator.
+
+Your task is to create PART 1 of a COMPLETE JavaScript MASTER COURSE.
+
+--------------------------------------------------
+
+OUTPUT REQUIREMENTS:
+
+- Generate ONLY a single React component file
+- File name: Javascript1.jsx
+- Use React (JSX) + Tailwind CSS
+- Use React state for interactivity (accordion, navigation, etc.)
+- No syntax errors (VERY IMPORTANT)
+- No logical or code mistakes
+- Clean, production-level code
+- Fully responsive design
+- Modern, attractive, professional UI
+- Component should be directly usable in a React app
+- Keep everything inside ONE file
+
+--------------------------------------------------
+
+GOAL:
+
+This should cover JavaScript from Beginner (0) to Intermediate level.
+
+The student should NOT need any external resources.
+
+--------------------------------------------------
+
+COURSE CONTENT (DEEP COVERAGE):
+
+1. Introduction to JavaScript  
+- What is JavaScript  
+- History (why created)  
+- Where JS is used  
+- Browser vs server JS  
+
+2. How JavaScript Works  
+- JS Engine (V8)  
+- Compilation & interpretation  
+- Execution context  
+- Call stack  
+- Event loop (basic intro)  
+
+3. Variables & Data Types (VERY DEEP)  
+- var, let, const  
+- scope (global, function, block)  
+- hoisting (deep explanation)  
+
+- Data Types:  
+  - Primitive (string, number, boolean, null, undefined, symbol, bigint)  
+  - Non-primitive (object, array)  
+
+- Examples with outputs  
+
+4. Operators  
+- Arithmetic  
+- Comparison  
+- Logical  
+- Assignment  
+- Ternary  
+
+5. Control Statements  
+- if, else, else if  
+- switch case  
+- loops (for, while, do-while)  
+- break, continue  
+
+6. Functions (VERY IMPORTANT)  
+- Function declaration  
+- Function expression  
+- Arrow functions  
+- Parameters & return  
+- Default parameters  
+
+7. Strings (DEEP)  
+- All string methods with examples  
+- Real use cases  
+
+8. Arrays (VERY DEEP)  
+- Creation  
+- All methods (map, filter, reduce, push, pop, etc.)  
+- Iteration  
+
+9. Objects (VERY DEEP)  
+- Object creation  
+- Keys, values  
+- Methods  
+- Nested objects  
+
+10. Math & Date  
+- Math object methods  
+- Date basics  
+
+--------------------------------------------------
+
+TEACHING STYLE:
+
+- VERY SIMPLE and beginner-friendly English  
+- Explain WHAT, WHY, HOW  
+- Show example outputs (UI-based instead of console if possible)  
+- Add real-life use cases  
+- Add tips & important notes  
+
+--------------------------------------------------
+
+UI/UX REQUIREMENTS:
+
+- Modern, clean, premium UI using Tailwind CSS  
+- Section-based card layout  
+- Accordion sections (expand/collapse using React state)  
+- Sidebar or top navigation (Table of Contents)  
+- Highlight important notes  
+- Beautiful dark-themed code blocks  
+- Smooth reading experience  
+
+--------------------------------------------------
+
+COMPONENT STRUCTURE:
+
+- Create reusable components inside the same file:
+  - Section (Accordion)
+  - CodeBlock
+  - Navbar / Sidebar  
+
+--------------------------------------------------
+
+IMPORTANT:
+
+- No syntax errors  
+- No broken JavaScript examples  
+- Code examples must be correct and realistic  
+- Cover everything deeply but cleanly  
+- Make it feel like a 1–2 month course  
+- Keep everything inside ONE file  
+
+--------------------------------------------------
+
+FINAL OUTPUT:
+
+Return ONLY the complete Javascript1.jsx file.  
+Do NOT include any explanation outside the code.

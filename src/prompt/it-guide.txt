@@ -1,0 +1,196 @@
+I want you to act as a senior software engineer, DevOps engineer, and IT industry mentor.
+
+Your task is to create a COMPLETE IT INDUSTRY MASTER GUIDE for a developer.
+
+--------------------------------------------------
+
+OUTPUT REQUIREMENTS:
+
+- Generate ONLY a single React component file
+- File name: ItGuide.jsx
+- Use React (JSX) + Tailwind CSS
+- Use React state for interactivity (accordion, navigation, etc.)
+- No syntax errors (VERY IMPORTANT)
+- Clean, production-level code
+- Fully responsive design
+- Modern, attractive, and professional UI
+- Component should be directly usable in a React app
+- Keep everything inside ONE file
+
+--------------------------------------------------
+
+GOAL:
+
+This component should act as a COMPLETE GUIDE for a developer preparing for the IT industry.
+
+The user should NOT need YouTube, blogs, or external documentation.
+
+This should feel like a real-world developer handbook + 2–3 month learning package.
+
+--------------------------------------------------
+
+COURSE / GUIDE CONTENT (COVER EVERYTHING DEEPLY):
+
+1. Introduction to IT Industry  
+- What is IT sector  
+- How software industry works  
+- Real-world development lifecycle  
+
+2. How Software is Built  
+- Idea → Planning → Development → Testing → Deployment → Maintenance  
+- Role of developers in companies  
+
+3. Programming Fundamentals  
+- What is programming language  
+- Types (low-level, high-level)  
+- Popular languages (JavaScript, Python, Java, C++)  
+- Where each language is used  
+
+4. Web vs App Development  
+- Website vs Web App vs Mobile App  
+- Differences & use cases  
+
+5. Frontend Development  
+- What it is  
+- Technologies (HTML, CSS, JS, React)  
+- Why used  
+
+6. Backend Development  
+- What it is  
+- Node.js, Express  
+- Server-side logic  
+
+7. Database  
+- What is database  
+- SQL vs NoSQL  
+- MongoDB basics  
+- Why database is important  
+
+8. How Frontend + Backend Work Together  
+- Request-response cycle  
+- APIs  
+- Data flow  
+
+9. Git & GitHub (VERY IMPORTANT)
+
+- What is Git  
+- What is GitHub  
+- Why version control is important  
+
+- ALL IMPORTANT COMMANDS:
+  - git init  
+  - git clone  
+  - git add  
+  - git commit  
+  - git push  
+  - git pull  
+  - git branch  
+  - git checkout  
+  - git merge  
+  - git stash  
+  - git log  
+
+- Real team workflow  
+
+10. VS Code (IMPORTANT)  
+- What is VS Code  
+- Why developers use it  
+- Important extensions  
+- Shortcuts & productivity tips  
+
+11. Deployment & Hosting  
+- What is deployment  
+- Why needed  
+- Hosting vs server  
+- Platforms overview  
+
+12. DevOps Basics (IMPORTANT)  
+- What is DevOps  
+- CI/CD  
+- Jenkins basics  
+- Automation  
+
+13. Cloud Platforms  
+- AWS (Amazon Web Services)  
+- Azure  
+- Why cloud is used  
+- Real-world use cases  
+
+14. Scaling & Performance  
+- What is scaling  
+- Horizontal vs vertical scaling  
+- Load balancing basics  
+
+15. Security Basics  
+- Authentication vs Authorization  
+- JWT basics  
+- HTTPS  
+
+16. Computer Basics  
+- CPU, RAM, storage  
+- OS basics  
+
+17. Development Best Practices  
+- Clean code  
+- Folder structure  
+- Naming conventions  
+
+18. Developer Productivity Tips  
+- Debugging  
+- Code optimization  
+- Smart shortcuts  
+
+19. Real Industry Workflow  
+- Agile basics  
+- Sprint, tasks  
+- Jira workflow  
+
+20. Extra Important Knowledge  
+- APIs  
+- REST APIs  
+- JSON  
+- Environment variables  
+
+--------------------------------------------------
+
+TEACHING STYLE:
+
+- VERY SIMPLE and beginner-friendly English  
+- Explain WHAT, WHY, and HOW  
+- Step-by-step explanations  
+- Real-world examples  
+- Add important notes and tips  
+
+--------------------------------------------------
+
+UI/UX REQUIREMENTS:
+
+- Modern, clean, premium UI using Tailwind CSS  
+- Section-based card layout  
+- Accordion sections (expand/collapse using React state)  
+- Sidebar or top navigation (Table of Contents)  
+- Highlight important notes (tips, warnings)  
+- Styled code blocks for commands  
+- Smooth and engaging reading experience  
+- Reusable components:
+  - Section (Accordion)
+  - CodeBlock
+  - Navbar / Sidebar  
+
+--------------------------------------------------
+
+IMPORTANT:
+
+- Do NOT skip any topic  
+- Do NOT give shallow explanations  
+- Make it deep, practical, and industry-level  
+- This should feel like a developer handbook  
+- Content + UI both should feel premium  
+- Keep everything inside ONE file  
+
+--------------------------------------------------
+
+FINAL OUTPUT:
+
+Return ONLY the complete ItGuide.jsx file.  
+Do NOT include any explanation outside the code.
